@@ -142,7 +142,6 @@ EvaluationPipeline.save_report(report)  # 落盘到 reports/
 - Python 3.11+
 - Pydantic V2（数据模型）
 - asyncio（并发评估）
-- reportlab（PDF 生成，可选）
 
 ## License
 
