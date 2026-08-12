@@ -1,0 +1,26 @@
+[evaluator]
+default_threshold = 0.6
+enable_llm_judge = false
+max_evaluation_workers = 4
+evaluation_timeout = 60
+
+[metric]
+latency_warning_threshold_ms = 3000
+cost_warning_threshold = 0.1
+accuracy_min_requirement = 0.7
+hallucination_max_tolerance = 0.2
+
+[monitor]
+enabled = true
+trace_all_calls = true
+enable_alerting = true
+alert_cooldown_seconds = 60
+data_retention_days = 30
+
+[llm]
+model = "qwen3.7-plus"
+base_url = "https://dashscope.aliyuncs.com/compatible-mode/v1"
+api_key = "your-api-key-here"
+max_tokens = 2048
+temperature = 0.0
+timeout = 60
